@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+::-webkit-scrollbar {
+    width: 2px;
+    height: 2px;
+  }
+  .no-select {
+    user-select: none;
+  }
+  
+  ::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px rgb(189, 189, 189);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgb(48, 48, 48);
+    border-radius: 8px;
+  }
+
+
+  /* progress bar */
+/* src/components/ProgressBar.css */
+
+.progress-bar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px; /* Adjust the height if needed */
+    background-color: #4d4d4d;
+    z-index: 9999;
+  }
+  
+  .progress-bar {
+    height: 100%;
+    background-color: #0f9889;
+    transition: width 0.5s ease-in-out;
+  }
+  /* end of progress bar */
+
